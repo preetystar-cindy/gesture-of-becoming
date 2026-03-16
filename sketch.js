@@ -17,6 +17,7 @@ let flashAlpha = 0;
 let rockFrames = 0;
 let triggerThreshold = 8;
 let triggerCooldown = 0;
+
 // Particle systems
 let sparkles = [];
 let orbitParticles = [];
